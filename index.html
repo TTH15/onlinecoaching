@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>オンラインコーチング・コンサルティング | 思考を整え、行動を設計する</title>
+    <meta name="description" content="Zoomで対話しながら、課題を構造化し、次の一歩を明確にする月額制オンラインコーチング・コンサルティング">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-inner">
+            <div class="logo">ONLINE COACHING</div>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-desktop">
+                <a href="#overview">サービス概要</a>
+                <a href="#target">こんな方へ</a>
+                <a href="#plans">料金プラン</a>
+                <a href="#flow">ご利用の流れ</a>
+                <a href="#faq">よくある質問</a>
+                <a href="#contact" class="nav-cta">無料相談</a>
+            </nav>
+
+            <!-- Hamburger Button -->
+            <button class="hamburger" id="hamburgerBtn" aria-label="メニューを開く" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="nav-mobile" id="navMobile">
+            <a href="#overview">サービス概要</a>
+            <a href="#target">こんな方へ</a>
+            <a href="#plans">料金プラン</a>
+            <a href="#flow">ご利用の流れ</a>
+            <a href="#faq">よくある質問</a>
+            <a href="#contact" class="nav-cta">無料相談</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Background Image with Blur -->
+        <div class="hero-bg">
+            <div class="hero-bg-image protected-image">
+                <img src="images/hero.png" alt="" draggable="false" aria-hidden="true">
+            </div>
+            <div class="hero-overlay"></div>
+        </div>
+        <!-- Hero Content -->
+        <div class="hero-content">
+            <div class="container">
+                <h1>あなたの思考を、ともに整える。</h1>
+                <p class="hero-subtitle">
+                    Zoomで対話しながら、課題を構造化し、次の一歩を明確にする。<br>
+                    月額制オンラインコーチング・コンサルティング
+                </p>
+                <div class="hero-badge">Zoom対応・月額制</div>
+                <a href="#contact" class="btn">無料相談を申し込む</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Overview Section -->
+    <section id="overview">
+        <div class="container">
+            <h2>オンライン完結。対話による思考の整理と行動設計。</h2>
+
+            <!-- Overview Image -->
+            <!-- <div class="section-image fade-in">
+                <div class="protected-image">
+                    <img src="images/walking.png" alt="継続的な伴走" draggable="false">
+                </div>
+            </div> -->
+
+            <div class="overview-content fade-in">
+                <p>
+                    このサービスは、Zoomを通じた1対1のセッションです。<br>
+                    コーチングの手法で「あなた自身の答え」を引き出しながら、コンサルティングの視点で「論理的な構造化」を行います。
+                </p>
+                <ul class="overview-list">
+                    <li><strong>場所を問わず受けられる</strong>：Zoomでの実施のため、全国どこからでも参加可能</li>
+                    <li><strong>継続的な伴走</strong>：月額制だからこそ、単発では得られない継続的なサポートを実現</li>
+                    <li><strong>思考の整理と行動の設計</strong>：悩みを言語化し、具体的な次の行動まで落とし込みます</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Section -->
+    <section id="target" class="target-section">
+        <!-- Background Image with Dark Overlay -->
+        <div class="target-bg">
+            <div class="target-bg-image protected-image">
+                <img src="images/target.png" alt="" draggable="false" aria-hidden="true">
+            </div>
+            <div class="target-overlay"></div>
+        </div>
+        <!-- Target Content -->
+        <div class="target-content">
+            <div class="container">
+                <h2>こんなお悩みをお持ちの方へ</h2>
+                <ul class="target-list fade-in">
+                    <li>漠然とした不安や焦りがあるが、何から手をつければいいかわからない</li>
+                    <li>一人で考えていると堂々巡りになってしまう</li>
+                    <li>信頼できる相手に定期的に話を聞いてもらいたい</li>
+                    <li>キャリアや事業について、冷静に整理する時間が欲しい</li>
+                    <li>目標はあるが、具体的な行動に落とし込めていない</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plans Section -->
+    <section id="plans">
+        <div class="container">
+            <h2>3つのプランからお選びいただけます</h2>
+            <div class="plans-grid">
+                <!-- Lite Plan -->
+                <div class="plan-card fade-in">
+                    <div class="plan-name">Liteプラン</div>
+                    <div class="plan-price">¥29,920</div>
+                    <div class="plan-price-note">／月（税別）</div>
+                    <ul class="plan-features">
+                        <li>月2回（各45分）</li>
+                        <li>思考整理・方向性の確認</li>
+                        <li>簡易フォローあり</li>
+                    </ul>
+                    <p class="plan-description">
+                        まずは試してみたい方、短時間で定期的に対話したい方向け。
+                    </p>
+                </div>
+
+                <!-- Standard Plan (Featured) -->
+                <div class="plan-card featured fade-in">
+                    <div class="plan-badge">★基本プラン</div>
+                    <div class="plan-name">Standardプラン</div>
+                    <div class="plan-price">¥39,900</div>
+                    <div class="plan-price-note">／月（税別）</div>
+                    <ul class="plan-features">
+                        <li>月2回（各60分）</li>
+                        <li>課題の構造化と行動設計</li>
+                        <li>フォローあり</li>
+                    </ul>
+                    <p class="plan-description">
+                        じっくり向き合いたい方に最適。多くの方がこちらを選択されています。
+                    </p>
+                </div>
+
+                <!-- Premium Plan -->
+                <div class="plan-card fade-in">
+                    <div class="plan-name">Premiumプラン</div>
+                    <div class="plan-price">¥59,960</div>
+                    <div class="plan-price-note">／月（税別）</div>
+                    <ul class="plan-features">
+                        <li>月4回（各60分）</li>
+                        <li>テーマ制限なし</li>
+                        <li>優先フォロー対応</li>
+                    </ul>
+                    <p class="plan-description">
+                        複数テーマを扱いたい方、集中的にサポートを受けたい方向け。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flow Section -->
+    <section id="flow" class="flow-section">
+        <!-- Background Image -->
+        <div class="flow-bg">
+            <div class="flow-bg-image protected-image">
+                <img src="images/session.png" alt="" draggable="false" aria-hidden="true">
+            </div>
+            <div class="flow-overlay"></div>
+        </div>
+        <!-- Flow Content -->
+        <div class="flow-content-wrapper">
+            <div class="container">
+                <h2>安心してご利用いただくために</h2>
+                <div class="flow-steps">
+                    <div class="flow-step fade-in">
+                        <div class="flow-number">1</div>
+                        <div class="flow-content">
+                            <h3>無料相談（30分）</h3>
+                            <p>まずはZoomで簡単なヒアリング。サービス内容や進め方をご説明します。</p>
+                        </div>
+                    </div>
+                    <div class="flow-step fade-in">
+                        <div class="flow-number">2</div>
+                        <div class="flow-content">
+                            <h3>初回セッション</h3>
+                            <p>現状の整理と、扱いたいテーマの確認。ゴールイメージを共有します。</p>
+                        </div>
+                    </div>
+                    <div class="flow-step fade-in">
+                        <div class="flow-number">3</div>
+                        <div class="flow-content">
+                            <h3>定期セッション</h3>
+                            <p>月2回または4回のペースで、対話を通じて思考を深めていきます。</p>
+                        </div>
+                    </div>
+                    <div class="flow-step fade-in">
+                        <div class="flow-number">4</div>
+                        <div class="flow-content">
+                            <h3>振り返りとフォロー</h3>
+                            <p>セッション後は簡単なまとめをお送りします。必要に応じてチャットでフォロー。</p>
+                        </div>
+                    </div>
+                    <div class="flow-step fade-in">
+                        <div class="flow-number">5</div>
+                        <div class="flow-content">
+                            <h3>継続 or 見直し</h3>
+                            <p>状況に応じてプランの変更や一時休止も可能です。柔軟に対応いたします。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <h2>よくあるご質問</h2>
+            <div class="faq-list fade-in">
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>料金は税込みですか？</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>いいえ、すべて税別表記となっております。お支払い時に別途消費税が加算されます。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>初めてでも大丈夫ですか？</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>はい、初めての方も多くいらっしゃいます。最初の無料相談で丁寧にご説明いたしますので、安心してお申し込みください。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>どんな悩みでも相談できますか？</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>キャリア、事業、人間関係、目標達成など幅広いテーマに対応しています。ただし、医療行為や法律相談には対応しておりませんのでご了承ください。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>セッションの内容は他の人に知られますか？</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>いいえ、セッション内容は守秘義務により厳守いたします。安心してお話しください。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>セッションの日程はどう決めますか？</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>毎月、ご都合の良い日時をお伺いして調整いたします。平日夜や土日も対応可能ですので、お気軽にご相談ください。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>セッションを録音・録画できますか？</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>申し訳ございませんが、録音・録画はご遠慮いただいております。セッション後に簡単なまとめをお送りしますのでご安心ください。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>キャンセルはいつまでにすればいいですか？</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>キャンセルは前日18時までにご連絡をお願いします。それ以降のキャンセルは1回分の消化となりますのでご了承ください。</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>プランの変更や休止はできますか？</span>
+                        <span class="faq-icon"></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>はい、状況に応じてプランの変更や一時休止が可能です。翌月からの変更となりますので、お早めにご相談ください。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="cta">
+        <!-- Background Image -->
+        <div class="cta-bg">
+            <div class="cta-bg-image protected-image">
+                <img src="images/afterSession.png" alt="" draggable="false" aria-hidden="true">
+            </div>
+            <div class="cta-overlay"></div>
+        </div>
+        <!-- CTA Content -->
+        <div class="cta-content">
+            <div class="container">
+                <h2>まずは無料相談から始めませんか？</h2>
+                <p class="cta-text">
+                    30分の無料相談で、あなたの状況を丁寧にお伺いします。<br>
+                    無理な勧誘は一切ありません。安心してお話しください。
+                </p>
+                <a href="#" class="btn btn-light" data-action="cta">無料相談を申し込む</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-company">
+                    <p class="footer-label">運営会社</p>
+                    <p class="footer-company-name">株式会社ACE CREATION</p>
+                </div>
+                <p class="footer-note">※本サービスは法人により運営されています</p>
+                <div class="footer-bottom">
+                    <p class="footer-copyright">&copy; <span id="year"></span> ACE CREATION Inc. All rights reserved.
+                    </p>
+                </div>
+            </div>
+            <script>
+                document.getElementById("year").textContent = new Date().getFullYear();
+            </script>
+        </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" class="modal" aria-hidden="true">
+        <div class="modal-overlay" data-modal-close></div>
+        <div class="modal-container" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="modal-close" data-modal-close aria-label="閉じる">
+                <span></span>
+                <span></span>
+            </button>
+            <div class="modal-header">
+                <h3 id="modalTitle">無料相談のお申し込み</h3>
+                <p class="modal-subtitle">以下のフォームにご記入ください。2営業日以内にご連絡いたします。</p>
+            </div>
+            <form id="contactForm" class="modal-form">
+                <div class="form-group">
+                    <label for="name">お名前 <span class="required">*</span></label>
+                    <input type="text" id="name" name="name" required placeholder="山田 太郎">
+                </div>
+                <div class="form-group">
+                    <label for="email">メールアドレス <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required placeholder="example@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="content">ご相談内容 <span class="required">*</span></label>
+                    <textarea id="content" name="content" rows="4" required
+                        placeholder="現在のお悩みや、相談したいテーマをお聞かせください"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>初回Zoomのご希望日時 <span class="required">*</span></label>
+                    <p class="form-note">第3希望までご選択ください（本日〜2週間以内 / 9:00〜22:30対応）</p>
+                    <div class="datetime-group">
+                        <div class="datetime-item">
+                            <span class="datetime-label">第1希望</span>
+                            <div class="datetime-inputs">
+                                <div class="date-picker-wrapper">
+                                    <button type="button" class="date-picker-btn" data-for="date1">
+                                        <span class="date-text placeholder">日付を選択</span>
+                                        <svg class="date-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                            stroke-width="2">
+                                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                            <line x1="16" y1="2" x2="16" y2="6" />
+                                            <line x1="8" y1="2" x2="8" y2="6" />
+                                            <line x1="3" y1="10" x2="21" y2="10" />
+                                        </svg>
+                                    </button>
+                                    <input type="date" id="date1" name="date1" required>
+                                </div>
+                                <select id="time1" name="time1" required>
+                                    <option value="">時間を選択</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="datetime-item">
+                            <span class="datetime-label">第2希望</span>
+                            <div class="datetime-inputs">
+                                <div class="date-picker-wrapper">
+                                    <button type="button" class="date-picker-btn" data-for="date2">
+                                        <span class="date-text placeholder">日付を選択</span>
+                                        <svg class="date-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                            stroke-width="2">
+                                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                            <line x1="16" y1="2" x2="16" y2="6" />
+                                            <line x1="8" y1="2" x2="8" y2="6" />
+                                            <line x1="3" y1="10" x2="21" y2="10" />
+                                        </svg>
+                                    </button>
+                                    <input type="date" id="date2" name="date2" required>
+                                </div>
+                                <select id="time2" name="time2" required>
+                                    <option value="">時間を選択</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="datetime-item">
+                            <span class="datetime-label">第3希望</span>
+                            <div class="datetime-inputs">
+                                <div class="date-picker-wrapper">
+                                    <button type="button" class="date-picker-btn" data-for="date3">
+                                        <span class="date-text placeholder">日付を選択</span>
+                                        <svg class="date-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                            stroke-width="2">
+                                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                                            <line x1="16" y1="2" x2="16" y2="6" />
+                                            <line x1="8" y1="2" x2="8" y2="6" />
+                                            <line x1="3" y1="10" x2="21" y2="10" />
+                                        </svg>
+                                    </button>
+                                    <input type="date" id="date3" name="date3" required>
+                                </div>
+                                <select id="time3" name="time3" required>
+                                    <option value="">時間を選択</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-submit">申し込みを送信する</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
